@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Supported",
+    "reference": "Customers may return unopened accessories within 30 days. Refunds are issued to the original payment method.",
+    "answer": "Customers may return unopened accessories within 30 days.",
+    "expected": ["supported"]
+  },
+  {
+    "name": "Unsupported",
+    "reference": "Standard delivery takes 5 business days. Tracking links are sent by email.",
+    "answer": "Every customer receives a complimentary laptop.",
+    "expected": ["unsupported"]
+  },
+  {
+    "name": "Mixed answer",
+    "reference": "Membership can be cancelled at any time. Standard delivery takes 5 business days.",
+    "answer": "Membership can be cancelled at any time. Standard delivery takes 2 business days. We provide free annual gift cards.",
+    "expected": ["supported", "partial", "unsupported"]
+  }
+]
